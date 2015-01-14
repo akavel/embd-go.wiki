@@ -1,5 +1,7 @@
 # Known tools for embedding binary data in Go applications:
 
+
+
 * [github.com/akavel/**embd-go**](https://github.com/akavel/embd-go)
 * [bitbucket.org/rj/**fileembed-go**](https://bitbucket.org/rj/fileembed-go/src) (BSD lic.)
 * [github.com/cratonica/**embed**](https://github.com/cratonica/embed) (MIT lic., gzipping)
@@ -8,8 +10,9 @@
 * [github.com/daaku/**go.fs**](https://github.com/daaku/go.fs)
 * [github.com/mjibson/**esc**](https://github.com/mjibson/esc) (MIT lic., nearly 1-file)
 * [github.com/GeertJohan/**go.rice**](https://github.com/GeertJohan/go.rice)
+* [github.com/cookieo9/**resources-go**](https://github.com/cookieo9/resources-go)
 * [bitbucket.org/tebeka/**nrsc**](https://bitbucket.org/tebeka/nrsc) (MIT lic., "needs zip in path")
-  * fork: [github.com/carbocation/gotogether](https://github.com/carbocation/gotogether)
+  * fork: [github.com/carbocation/**gotogether**](https://github.com/carbocation/gotogether)
 
 * [github.com/aleksa/**gopacker**](https://github.com/aleksa/gopacker) (in Perl, MIT lic.)
 
