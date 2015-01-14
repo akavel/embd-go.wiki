@@ -7,9 +7,11 @@
 * [github.com/qorio/**embedfs**](https://github.com/qorio/embedfs)
 * [github.com/daaku/**go.fs**](https://github.com/daaku/go.fs)
 * [github.com/mjibson/**esc**](https://github.com/mjibson/esc) (MIT lic., nearly 1-file)
-* [github.com/GeertJohan/go.rice](https://github.com/GeertJohan/go.rice)
+* [github.com/GeertJohan/**go.rice**](https://github.com/GeertJohan/go.rice)
+* [bitbucket.org/tebeka/**nrsc**](https://bitbucket.org/tebeka/nrsc) (MIT lic., "needs zip in path")
+  * fork: [github.com/carbocation/gotogether](https://github.com/carbocation/gotogether)
 
-* [github.com/aleksa/gopacker](https://github.com/aleksa/gopacker) (in Perl, MIT lic.)
+* [github.com/aleksa/**gopacker**](https://github.com/aleksa/gopacker) (in Perl, MIT lic.)
 
 *(based initially on [a post by Kevin D](https://groups.google.com/d/msg/golang-nuts/46pigk24O34/UaEGruiWXucJ))*
 
