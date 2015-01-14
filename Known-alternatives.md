@@ -1,6 +1,4 @@
-# Known tools for embedding binary data in Go applications:
-
-
+## Known tools for embedding binary data in Go applications:
 
 * [github.com/akavel/**embd-go**](https://github.com/akavel/embd-go)
 * [github.com/cratonica/**embed**](https://github.com/cratonica/embed) (MIT lic., gzipping)
@@ -15,10 +13,12 @@
 * [bitbucket.org/tebeka/**nrsc**](https://bitbucket.org/tebeka/nrsc) (MIT lic., "needs zip in path")
 * [github.com/cookieo9/**resources-go**](https://github.com/cookieo9/resources-go)
 
-* [https://github.com/akavel/**rsrc**](https://github.com/akavel/rsrc) (for Windows .ico files)
-
-## not written in Go:
+### For Go, but not in Go:
 * [github.com/aleksa/**gopacker**](https://github.com/aleksa/gopacker) (in Perl, MIT lic.)
 
-*(based initially on [a post by Kevin D](https://groups.google.com/d/msg/golang-nuts/46pigk24O34/UaEGruiWXucJ))*
+## Special purpose tools:
+* [https://github.com/akavel/**rsrc**](https://github.com/akavel/rsrc) (for Windows .ico files)
+
+
+*(page based initially on [a list by Kevin D](https://groups.google.com/d/msg/golang-nuts/46pigk24O34/UaEGruiWXucJ))*
 
