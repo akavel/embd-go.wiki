@@ -3,3 +3,5 @@
 * [github.com/akavel/**embd-go**](https://github.com/akavel/embd-go)
 * [bitbucket.org/rj/**fileembed-go**](https://bitbucket.org/rj/fileembed-go/src) (BSD lic.)
 * [github.com/cratonica/**embed**](https://github.com/cratonica/embed) (MIT lic., gzipping)
+* [github.com/jessevdk/**go-assets-builder**](https://github.com/jessevdk/go-assets-builder) (can gzip)
+* [github.com/qorio/**embedfs**](https://github.com/qorio/embedfs)
