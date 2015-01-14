@@ -14,7 +14,7 @@
 * [bitbucket.org/tebeka/**nrsc**](https://bitbucket.org/tebeka/nrsc) (MIT lic., "needs zip in path")
   * fork: [github.com/carbocation/**gotogether**](https://github.com/carbocation/gotogether)
 
-* [https://github.com/akavel/rsrc](https://github.com/akavel/rsrc) (for Windows .ico files)
+* [https://github.com/akavel/**rsrc**](https://github.com/akavel/rsrc) (for Windows .ico files)
 
 * [github.com/aleksa/**gopacker**](https://github.com/aleksa/gopacker) (in Perl, MIT lic.)
 
